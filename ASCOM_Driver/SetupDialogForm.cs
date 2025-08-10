@@ -4,11 +4,12 @@
  * Licensed under the MIT License. See the accompanying LICENSE file for terms.
  */
 
+using ASCOM.GG;
 using System;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
 
-namespace ASCOM.DarkSkyGeek
+namespace ASCOM.GG
 {
     // Form not registered for COM!
     [ComVisible(false)]

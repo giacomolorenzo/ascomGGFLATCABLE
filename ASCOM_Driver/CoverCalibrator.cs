@@ -16,18 +16,18 @@ using System.Runtime.InteropServices;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace ASCOM.DarkSkyGeek
+namespace ASCOM.GG
 {
     //
-    // Your driver's DeviceID is ASCOM.DarkSkyGeek.TelescopeCoverV2
+    // Your driver's DeviceID is ASCOM.GG.TelescopeCoverV2
     //
-    // The Guid attribute sets the CLSID for ASCOM.DarkSkyGeek.TelescopeCoverV2
+    // The Guid attribute sets the CLSID for ASCOM.GG.TelescopeCoverV2
     // The ClassInterface/None attribute prevents an empty interface called
-    // _DarkSkyGeek from being created and used as the [default] interface
+    // GG from being created and used as the [default] interface
     //
 
     /// <summary>
-    /// DarkSkyGeek Telescope Cover & Spectral Calibrator ASCOM Driver.
+    /// GG Telescope Cover & Spectral Calibrator ASCOM Driver.
     /// </summary>
     [Guid("6a7ab618-7bab-44c3-81eb-d1aac21decfd")]
     [ClassInterface(ClassInterfaceType.None)]
@@ -121,12 +121,12 @@ namespace ASCOM.DarkSkyGeek
         internal TraceLogger tl;
         private ushort brightness = MIN_BRIGHTNESS;
         /// <summary>
-        /// Initializes a new instance of the <see cref="DarkSkyGeek"/> class.
+        /// Initializes a new instance of the <see cref="GG"/> class.
         /// Must be public for COM registration.
         /// </summary>
         public TelescopeCoverV2()
         {
-            tl = new TraceLogger("", "DarkSkyGeek");
+            tl = new TraceLogger("", "GG");
             tl.LogMessage("TelescopeCoverV2", "Starting initialization");
             ReadProfile();
             connectedState = false;
@@ -177,22 +177,15 @@ namespace ASCOM.DarkSkyGeek
 
         /// <summary>Invokes the specified device-specific custom action.</summary>
         /// <param name="ActionName">A well known name agreed by interested parties that represents the action to be carried out.</param>
-        /// <param name="ActionParameters">List of required parameters or an <see cref="String.Empty">Empty String</see> if none are required.</param>
+        /// <param name="ActionParameters">List of required parameters or an <see cref="string.Empty">Empty String</see> if none are required.</param>
         /// <returns>A string response. The meaning of returned strings is set by the driver author.
         /// <para>Suppose filter wheels start to appear with automatic wheel changers; new actions could be <c>QueryWheels</c> and <c>SelectWheel</c>. The former returning a formatted list
         /// of wheel names and the second taking a wheel name and making the change, returning appropriate values to indicate success or failure.</para>
         /// </returns>
         public string Action(string actionName, string actionParameters)
         {
-            switch (actionName.ToUpper())
-            {
-                case "CALIBRATECOVERPOSITIONFEEDBACK":
-                    string response = SendCommandToDevice("CalibrateCoverPositionFeedback", COMMAND_COVER_CALIBRATE, RESULT_COVER_CALIBRATE);
-                    return response;
-                default:
-                    LogMessage("", "Action {0} not implemented", actionName);
-                    throw new ActionNotImplementedException("Action " + actionName + " is not implemented by this driver");
-            }
+            LogMessage("", "Action {0}, parameters {1} not implemented", actionName, actionParameters);
+            throw new ActionNotImplementedException("Action " + actionName + " is not implemented by this driver");
         }
 
         /// <summary>

@@ -8,8 +8,8 @@
     <ProjectGuid>{487C6BA8-6116-49CF-9A8A-EDEE59851F18}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>ASCOM.DarkSkyGeek</RootNamespace>
-    <AssemblyName>ASCOM.DarkSkyGeek.TelescopeCoverV2</AssemblyName>
+    <RootNamespace>ASCOM.GG</RootNamespace>
+    <AssemblyName>ASCOM.GG.TelescopeCoverV2</AssemblyName>
     <FileUpgradeFlags>
     </FileUpgradeFlags>
     <UpgradeBackupLocation>

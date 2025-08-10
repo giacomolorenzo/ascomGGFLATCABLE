@@ -7,12 +7,12 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
 
-[assembly: AssemblyTitle("ASCOM.DarkSkyGeek.TelescopeCoverV2")]
-[assembly: AssemblyDescription("DarkSkyGeek Telescope Cover & Spectral Calibrator")]
+[assembly: AssemblyTitle("ASCOM.GG.TelescopeCoverV2")]
+[assembly: AssemblyDescription("GG Telescope Cover Cabled driver")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("DarkSkyGeek Telescope Cover & Spectral Calibrator")]
-[assembly: AssemblyCopyright("Copyright © 2024 - Present, Julien Lecomte - All Rights Reserved")]
+[assembly: AssemblyProduct("GG Telescope Cover Cabled")]
+[assembly: AssemblyCopyright("Copyright © 2024 - Present, Giacomo Lorenzo and Giovanni Sebellin - All Rights Reserved")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

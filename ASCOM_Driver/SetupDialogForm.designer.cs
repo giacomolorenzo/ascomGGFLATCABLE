@@ -4,7 +4,7 @@
  * Licensed under the MIT License. See the accompanying LICENSE file for terms.
  */
 
-namespace ASCOM.DarkSkyGeek
+namespace ASCOM.GG
 {
     partial class SetupDialogForm
     {
@@ -54,7 +54,7 @@ namespace ASCOM.DarkSkyGeek
             this.cmdOK.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.cmdOK.DialogResult = System.Windows.Forms.DialogResult.OK;
             this.cmdOK.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmdOK.Image = global::ASCOM.DarkSkyGeek.Properties.Resources.icon_ok_24;
+            this.cmdOK.Image = global::ASCOM.GG.Properties.Resources.icon_ok_24;
             this.cmdOK.Location = new System.Drawing.Point(199, 147);
             this.cmdOK.Name = "cmdOK";
             this.cmdOK.Padding = new System.Windows.Forms.Padding(5, 0, 0, 0);
@@ -69,7 +69,7 @@ namespace ASCOM.DarkSkyGeek
             this.cmdCancel.CausesValidation = false;
             this.cmdCancel.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.cmdCancel.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmdCancel.Image = global::ASCOM.DarkSkyGeek.Properties.Resources.icon_cancel_24;
+            this.cmdCancel.Image = global::ASCOM.GG.Properties.Resources.icon_cancel_24;
             this.cmdCancel.Location = new System.Drawing.Point(281, 147);
             this.cmdCancel.Name = "cmdCancel";
             this.cmdCancel.Size = new System.Drawing.Size(74, 37);
@@ -110,7 +110,7 @@ namespace ASCOM.DarkSkyGeek
             // DSGLogo
             // 
             this.DSGLogo.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.DSGLogo.Image = global::ASCOM.DarkSkyGeek.Properties.Resources.darkskygeek;
+            this.DSGLogo.Image = global::ASCOM.GG.Properties.Resources.darkskygeek;
             this.DSGLogo.Location = new System.Drawing.Point(13, 12);
             this.DSGLogo.Name = "DSGLogo";
             this.DSGLogo.Size = new System.Drawing.Size(120, 120);
